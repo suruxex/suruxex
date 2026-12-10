@@ -31,7 +31,6 @@ I build software, game-server plugins, automation scripts, and cross-platform ap
 
 * **[PODVAL 2.0 | CS:GO Legacy](https://podval-server.ru)** — 5v5 128-tick community game server & custom web portal with live player telemetry, automated server administration, custom anti-cheat engineering, and seasonal rankings.
 * **[CS-GO-Legacy-Player-Duels-Plugin-SERVER-](https://github.com/suruxex/CS-GO-Legacy-Player-Duels-Plugin-SERVER-)** — Custom SourceMod 1v1 duel plugin for CS:GO Legacy (`!duel`) featuring multi-weapon arenas, real-time scoreboard HUD panels, and classic HL1 sound integration.
-* **[Wand-Enhancer-E](https://github.com/suruxex/Wand-Enhancer-E)** — C# UX and interoperability extension built on `.NET` for Windows desktop workflows.
 
 <hr>
 
