@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="165" viewBox="0 0 854 165" role="img" aria-label="Greetings, comrade!">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="45%" stop-color="#2a0a0e"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#dc2626" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#450a0a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#b91c1c" stop-opacity="0.4"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="854" height="165" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="854" height="165" fill="url(#bgGrad)"/>
+
+    <!-- Subtle tactical grid -->
+    <g stroke="#ef4444" stroke-opacity="0.08" stroke-width="1">
+      <line x1="0" y1="33" x2="854" y2="33"/>
+      <line x1="0" y1="66" x2="854" y2="66"/>
+      <line x1="0" y1="99" x2="854" y2="99"/>
+      <line x1="0" y1="132" x2="854" y2="132"/>
+      <line x1="142" y1="0" x2="142" y2="165"/>
+      <line x1="284" y1="0" x2="284" y2="165"/>
+      <line x1="427" y1="0" x2="427" y2="165"/>
+      <line x1="569" y1="0" x2="569" y2="165"/>
+      <line x1="712" y1="0" x2="712" y2="165"/>
+    </g>
+
+    <!-- Animated waves -->
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M0,118 C210,150 430,85 854,125 L854,165 L0,165 Z;
+                M0,128 C230,90 460,150 854,112 L854,165 L0,165 Z;
+                M0,118 C210,150 430,85 854,125 L854,165 L0,165 Z"/>
+    </path>
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,132 C240,95 520,155 854,118 L854,165 L0,165 Z;
+                M0,116 C280,152 540,95 854,135 L854,165 L0,165 Z;
+                M0,132 C240,95 520,155 854,118 L854,165 L0,165 Z"/>
+    </path>
+
+    <!-- Corner brackets -->
+    <path d="M18,32 L18,18 L32,18" fill="none" stroke="#ef4444" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M822,18 L836,18 L836,32" fill="none" stroke="#ef4444" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M18,133 L18,147 L32,147" fill="none" stroke="#ef4444" stroke-width="2" stroke-opacity="0.75"/>
+    <path d="M822,147 L836,147 L836,133" fill="none" stroke="#ef4444" stroke-width="2" stroke-opacity="0.75"/>
+
+    <!-- Border -->
+    <rect x="0.5" y="0.5" width="853" height="164" rx="12" ry="12" fill="none" stroke="#dc2626" stroke-opacity="0.45"/>
+
+    <!-- Main title -->
+    <text x="427" y="70" text-anchor="middle" fill="#ffffff"
+      font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+      font-size="36" font-weight="800" letter-spacing="0.5">Greetings, comrade!</text>
+
+    <!-- Subtitle (XML-escaped ampersand!) -->
+    <text x="427" y="104" text-anchor="middle" fill="#fecaca"
+      font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+      font-size="16" font-weight="600" letter-spacing="0.3">Software Developer  |  Network &amp; Systems Administrator</text>
+  </g>
+</svg>
