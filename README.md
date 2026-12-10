@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:991b1b,100:dc2626&height=155&section=header&text=Greetings%2C%20comrade!&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Network%20%26%20Systems%20Administrator&descSize=16&descAlignY=62&descColor=fca5a5" alt="Greetings, comrade!" width="100%" />
+  <img src="./assets/banner.svg" alt="Greetings, comrade!" width="100%" />
 </p>
 
 ### `suruxex` / `Mao` — Software Developer & Network Systems Administrator
